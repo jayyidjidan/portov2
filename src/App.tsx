@@ -66,10 +66,10 @@ const projects: Project[] = [
     href: 'https://github.com/jayyidjidan/TaskioKatalon', // TODO: replace with the real project link
   },
   {
-    title: 'Autobridge IOT',
-    description: 'API Testing and performance testing for IOT project',
-    image: `${A}/5ce5f.png`, // TODO: replace with your own screenshot
-    href: '#', // TODO: replace with the real project link
+    title: 'Nesser Hotel (In Progress)',
+    description: 'API Testing and performance testing project using Postman and JMeter',
+    image: `${A}/projects/nesser.png`, // TODO: replace with your own screenshot
+    href: 'https://github.com/jayyidjidan/Nesser-Hotel-Booking', // TODO: replace with the real project link
   },
 ]
 
@@ -340,7 +340,7 @@ export default function App() {
                     Download CV
                   </Button>
                 </div>
-              </div>
+               </div>
             </div>
           </section>
 
