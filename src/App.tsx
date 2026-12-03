@@ -66,7 +66,7 @@ const projects: Project[] = [
     href: 'https://github.com/jayyidjidan/TaskioKatalon', // TODO: replace with the real project link
   },
   {
-    title: 'Nesser Hotel (In Progress)',
+    title: 'Nesser Hotel (80%)',
     description: 'API Testing and performance testing project using Postman and JMeter',
     image: `${A}/projects/nesser.png`, // TODO: replace with your own screenshot
     href: 'https://github.com/jayyidjidan/Nesser-Hotel-Booking', // TODO: replace with the real project link
