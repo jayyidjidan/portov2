@@ -32,6 +32,9 @@ const tools: Record<string, Tool[]> = {
     ['Linux CMD', 'd6fbe.svg'],
     ['Loki', '8fcd5.svg'],
     ['OpenTelemetry', '5d3c5.svg'],
+    ['ArgoCD', '5d3c5.svg'],
+    ['Trivy', '5d3c5.svg'],
+    ['SonarQube', '5d3c5.svg'],
   ].map(([name, icon]) => ({ name, icon })),
   Database: [
     ['MySQL', '6fd7e.svg'],
@@ -61,7 +64,7 @@ const projects: Project[] = [
   },
   {
     title: 'Taskflow CI/CD',
-    description: 'CI/CD Pipeline using sonarqube. trivy and argocd',
+    description: 'CI/CD Pipeline using sonarqube. trivy and argocd for code scanning and manifest deployment',
     image: `${A}/projects/taskflow.png`, // TODO: replace with your own screenshot
     href: 'https://github.com/jayyidjidan/taskflow', // TODO: replace with the real project link
   },
