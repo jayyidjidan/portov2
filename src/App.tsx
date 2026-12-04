@@ -60,6 +60,12 @@ const projects: Project[] = [
     href: 'https://github.com/jayyidjidan/Stockify',
   },
   {
+    title: 'Taskflow CI/CD',
+    description: 'CI/CD Pipeline using sonarqube. trivy and argocd',
+    image: `${A}/projects/taskflow.png`, // TODO: replace with your own screenshot
+    href: 'https://github.com/jayyidjidan/taskflow', // TODO: replace with the real project link
+  },
+  {
     title: 'Taskio Testing',
     description: 'End to End Testing Project from test plan to test reporting',
     image: `${A}/5ce5f.png`, // TODO: replace with your own screenshot
